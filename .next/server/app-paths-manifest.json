@@ -1,0 +1,13 @@
+{
+  "/page": "app/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/(auth)/sign-in/[[...sign-in]]/page": "app/(auth)/sign-in/[[...sign-in]]/page.js",
+  "/(main)/dashboard/page": "app/(main)/dashboard/page.js",
+  "/(main)/onboarding/page": "app/(main)/onboarding/page.js",
+  "/(main)/resume/page": "app/(main)/resume/page.js",
+  "/(main)/ai-cover-letter/page": "app/(main)/ai-cover-letter/page.js",
+  "/(main)/ai-cover-letter/new/page": "app/(main)/ai-cover-letter/new/page.js",
+  "/(main)/ai-cover-letter/[id]/page": "app/(main)/ai-cover-letter/[id]/page.js",
+  "/(main)/interview/page": "app/(main)/interview/page.js",
+  "/(main)/interview/mock/page": "app/(main)/interview/mock/page.js"
+}
